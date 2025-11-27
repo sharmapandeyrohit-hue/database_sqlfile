@@ -1,0 +1,6 @@
+CREATE LOGIN user1 WITH PASSWORD = 'User@123';
+USE film;
+CREATE USER user1 FOR LOGIN user1;
+GRANT SELECT ON MOVIE_Table TO user1;
+
+
